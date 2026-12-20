@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arjun — 6 Month Full-Stack Career Roadmap</title>
+    <style>
+      :root {
+        --bg: #f6f7fb;
+        --card: #fff;
+        --text: #172033;
+        --muted: #667085;
+        --line: #e4e7ec;
+        --accent: #2563eb;
+        --accent2: #eef4ff;
+        --green: #15803d;
+        --greenbg: #ecfdf3;
+        --orange: #b45309;
+        --orangebg: #fff7ed;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          Inter,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        line-height: 1.5;
+      }
+      .wrap {
+        max-width: 1180px;
+        margin: auto;
+        padding: 28px 18px 60px;
+      }
+      header {
+        background: linear-gradient(135deg, #172554, #2563eb);
+        color: white;
+        border-radius: 20px;
+        padding: 30px;
+        margin-bottom: 20px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 32px;
+      }
+      h2 {
+        margin: 0 0 12px;
+        font-size: 23px;
+      }
+      h3 {
+        margin: 18px 0 8px;
+        font-size: 18px;
+      }
+      p {
+        margin: 6px 0;
+      }
+      .subtitle {
+        opacity: 0.9;
+        max-width: 800px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        margin-top: 20px;
+      }
+      .stat {
+        background: rgba(255, 255, 255, 0.12);
+        padding: 14px;
+        border-radius: 12px;
+      }
+      .stat b {
+        display: block;
+        font-size: 22px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        padding: 20px;
+        margin: 16px 0;
+        box-shadow: 0 3px 12px rgba(16, 24, 40, 0.04);
+      }
+      .phase {
+        border-left: 5px solid var(--accent);
+      }
+      .tag {
+        display: inline-block;
+        padding: 4px 9px;
+        border-radius: 999px;
+        background: var(--accent2);
+        color: var(--accent);
+        font-size: 12px;
+        font-weight: 700;
+        margin: 2px 4px 2px 0;
+      }
+      .success {
+        background: var(--greenbg);
+        color: var(--green);
+      }
+      .warn {
+        background: var(--orangebg);
+        color: var(--orange);
+      }
+      .month-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 12px;
+      }
+      .month {
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 16px;
+        background: #fff;
+      }
+      .month strong {
+        font-size: 17px;
+      }
+      ul {
+        padding-left: 22px;
+        margin: 8px 0;
+      }
+      li {
+        margin: 6px 0;
+      }
+      .checklist label {
+        display: block;
+        padding: 7px 0;
+        cursor: pointer;
+      }
+      input[type="checkbox"] {
+        margin-right: 9px;
+        transform: translateY(1px);
+      }
+      .progress-wrap {
+        height: 12px;
+        background: #e9edf5;
+        border-radius: 99px;
+        overflow: hidden;
+        margin: 8px 0 14px;
+      }
+      .progress {
+        height: 100%;
+        width: 0;
+        background: var(--accent);
+        transition: 0.2s;
+      }
+      .routine {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        padding: 10px;
+        border-bottom: 1px solid var(--line);
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #f8fafc;
+      }
+      .footer {
+        color: var(--muted);
+        font-size: 13px;
+        text-align: center;
+        margin-top: 25px;
+      }
+      .btn {
+        border: 0;
+        background: var(--accent);
+        color: white;
+        border-radius: 9px;
+        padding: 9px 13px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .btn.secondary {
+        background: #eef2f7;
+        color: #344054;
+      }
+      .actions {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      @media (max-width: 850px) {
+        .grid,
+        .month-grid,
+        .routine {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 560px) {
+        .grid,
+        .month-grid,
+        .routine {
+          grid-template-columns: 1fr;
+        }
+        h1 {
+          font-size: 26px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>6-Month Full-Stack Career Roadmap</h1>
+        <p class="subtitle">
+          September 2026 → March 2027: build technical depth, interview confidence, communication,
+          visible work, and financial runway before the April 2027 appraisal / career decision.
+        </p>
+        <div class="grid">
+          <div class="stat"><b>1</b><span>JavaScript + DSA</span></div>
+          <div class="stat"><b>2</b><span>React + MERN</span></div>
+          <div class="stat"><b>3</b><span>Project + Deployment</span></div>
+          <div class="stat"><b>4</b><span>System Design + Interviews</span></div>
+        </div>
+      </header>
+
+      <div class="card">
+        <h2>How to use this page</h2>
+        <p>
+          Do not try to finish everything at once. Follow the phases in order. Check boxes as you
+          complete topics, and use the weekly routine to keep momentum.
+        </p>
+        <div class="actions">
+          <button class="btn" onclick="window.print()">Print / Save PDF</button>
+          <button class="btn secondary" onclick="resetChecks()">Reset checklist</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>6-Month Timeline</h2>
+        <div class="month-grid">
+          <div class="month">
+            <strong>September</strong><br /><span class="tag">Foundation</span>
+            <ul>
+              <li>Increment follow-up</li>
+              <li>Proof-of-work log</li>
+              <li>JS fundamentals</li>
+              <li>Start DSA in JS</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>October</strong><br /><span class="tag">JS + React</span>
+            <ul>
+              <li>Finish core JS</li>
+              <li>Arrays/strings/hashmaps</li>
+              <li>React fundamentals</li>
+              <li>Start speaking practice</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>November</strong><br /><span class="tag">Backend</span>
+            <ul>
+              <li>Node + Express</li>
+              <li>REST APIs</li>
+              <li>MongoDB + SQL</li>
+              <li>Auth/RBAC/security</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>December</strong><br /><span class="tag">Production</span>
+            <ul>
+              <li>Build serious MERN project</li>
+              <li>Linux/Nginx/PM2</li>
+              <li>AWS basics</li>
+              <li>Deploy project</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>January</strong><br /><span class="tag">Interview Depth</span>
+            <ul>
+              <li>DSA patterns</li>
+              <li>System design basics</li>
+              <li>Project explanation</li>
+              <li>Mock technical answers</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>February</strong><br /><span class="tag">Market Ready</span>
+            <ul>
+              <li>Resume/GitHub</li>
+              <li>Mock interviews</li>
+              <li>DSA revision</li>
+              <li>Interview question bank</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>March</strong><br /><span class="tag success">Decision Ready</span>
+            <ul>
+              <li>Bond completion</li>
+              <li>Final appraisal evidence</li>
+              <li>Market testing</li>
+              <li>Negotiation preparation</li>
+            </ul>
+          </div>
+          <div class="month">
+            <strong>April</strong><br /><span class="tag warn">Appraisal</span>
+            <ul>
+              <li>Present impact</li>
+              <li>Discuss compensation</li>
+              <li>Evaluate growth path</li>
+              <li>Compare real opportunities</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 1 — JavaScript + DSA</h2>
+        <p>
+          <span class="tag">Weeks 1–6</span> Goal: become comfortable explaining JavaScript and
+          solving DSA problems in JavaScript.
+        </p>
+        <h3>JavaScript interview theory</h3>
+        <div class="checklist">
+          <label><input type="checkbox" /> var, let, const</label>
+          <label><input type="checkbox" /> Scope and lexical scope</label>
+          <label><input type="checkbox" /> Hoisting</label>
+          <label><input type="checkbox" /> Closures</label>
+          <label><input type="checkbox" /> Execution context</label>
+          <label><input type="checkbox" /> this</label>
+          <label><input type="checkbox" /> call / apply / bind</label>
+          <label><input type="checkbox" /> Prototypes</label>
+          <label><input type="checkbox" /> Objects, destructuring, spread/rest</label>
+          <label><input type="checkbox" /> Array methods</label>
+          <label><input type="checkbox" /> Promises</label>
+          <label><input type="checkbox" /> async/await</label>
+          <label><input type="checkbox" /> Event loop + microtasks/macrotasks</label>
+          <label><input type="checkbox" /> Error handling</label>
+          <label><input type="checkbox" /> ES6+ and modules</label>
+        </div>
+        <h3>DSA order</h3>
+        <div class="checklist">
+          <label
+            ><input type="checkbox" /> Arrays -
+            https://www.geeksforgeeks.org/javascript/javascript-array-interview-questions-and-answers/</label
+          >
+          <label
+            ><input type="checkbox" /> Strings -
+            https://www.geeksforgeeks.org/javascript/javascript-strings/</label
+          >
+          <label><input type="checkbox" /> HashMap / Set</label>
+          <label><input type="checkbox" /> Two pointers</label>
+          <label><input type="checkbox" /> Sliding window</label>
+          <label><input type="checkbox" /> Stack / Queue</label>
+          <label><input type="checkbox" /> Binary search</label>
+          <label><input type="checkbox" /> Linked list</label>
+          <label><input type="checkbox" /> Trees</label>
+          <label><input type="checkbox" /> Recursion</label>
+          <label><input type="checkbox" /> Basic graphs</label>
+        </div>
+        <p>
+          <b>Target:</b> 3–5 quality DSA problems/week. Focus on patterns and explaining your
+          solution, not collecting hundreds of problems.
+        </p>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 2 — React + Frontend</h2>
+        <p>
+          <span class="tag">Weeks 7–10</span> Goal: explain React internals and build features
+          without relying on tutorials.
+        </p>
+        <div class="checklist">
+          <label><input type="checkbox" /> Components, props and state</label>
+          <label><input type="checkbox" /> Rendering and reconciliation</label>
+          <label><input type="checkbox" /> useState / useEffect</label>
+          <label><input type="checkbox" /> useMemo / useCallback / useRef</label>
+          <label><input type="checkbox" /> Context and custom hooks</label>
+          <label><input type="checkbox" /> Forms and validation</label>
+          <label><input type="checkbox" /> API calls + loading/error states</label>
+          <label><input type="checkbox" /> Redux Toolkit</label>
+          <label><input type="checkbox" /> Authentication + protected routes</label>
+          <label><input type="checkbox" /> RBAC</label>
+          <label><input type="checkbox" /> Performance optimization</label>
+          <label><input type="checkbox" /> Lazy loading / code splitting</label>
+        </div>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 3 — Build One Serious MERN Project</h2>
+        <p>
+          <span class="tag">Weeks 9–14</span> Suggested project:
+          <b>Employee / Expense Management SaaS</b>. The goal is production-style implementation,
+          not another basic Todo app.
+        </p>
+        <div class="checklist">
+          <label><input type="checkbox" /> Project architecture planned</label>
+          <label><input type="checkbox" /> Login/register</label>
+          <label><input type="checkbox" /> JWT authentication</label>
+          <label><input type="checkbox" /> Admin + employee RBAC</label>
+          <label><input type="checkbox" /> CRUD APIs</label>
+          <label><input type="checkbox" /> Search/filtering/pagination</label>
+          <label><input type="checkbox" /> Form validation</label>
+          <label><input type="checkbox" /> Error/loading/empty states</label>
+          <label><input type="checkbox" /> File upload</label>
+          <label><input type="checkbox" /> Redux Toolkit</label>
+          <label><input type="checkbox" /> MongoDB schema/indexes</label>
+          <label><input type="checkbox" /> Basic SQL integration or SQL practice</label>
+          <label><input type="checkbox" /> README + architecture diagram</label>
+        </div>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 4 — Node + MERN Interview Theory</h2>
+        <p><span class="tag">Weeks 11–15</span></p>
+        <h3>Backend</h3>
+        <div class="checklist">
+          <label><input type="checkbox" /> Node.js event loop</label>
+          <label><input type="checkbox" /> Express architecture</label>
+          <label><input type="checkbox" /> Middleware</label>
+          <label><input type="checkbox" /> Controller/service structure</label>
+          <label><input type="checkbox" /> JWT + password hashing</label>
+          <label><input type="checkbox" /> Authorization / RBAC</label>
+          <label><input type="checkbox" /> Validation + error handling</label>
+          <label><input type="checkbox" /> CORS + security basics</label>
+          <label><input type="checkbox" /> Rate limiting + logging</label>
+        </div>
+        <h3>Database + REST</h3>
+        <div class="checklist">
+          <label><input type="checkbox" /> MongoDB schema design</label>
+          <label><input type="checkbox" /> Indexes</label>
+          <label><input type="checkbox" /> Aggregation</label>
+          <label><input type="checkbox" /> Transactions</label>
+          <label><input type="checkbox" /> SQL joins/indexes/transactions</label>
+          <label><input type="checkbox" /> HTTP methods + status codes</label>
+          <label><input type="checkbox" /> Cookies vs JWT</label>
+          <label><input type="checkbox" /> Pagination + API versioning</label>
+          <label><input type="checkbox" /> Idempotency basics</label>
+        </div>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 5 — Deployment + AWS</h2>
+        <p>
+          <span class="tag">Weeks 16–18</span> Goal: deploy your own project and understand every
+          component.
+        </p>
+        <div class="checklist">
+          <label><input type="checkbox" /> Linux + SSH basics</label>
+          <label><input type="checkbox" /> Nginx reverse proxy</label>
+          <label><input type="checkbox" /> PM2 process management</label>
+          <label><input type="checkbox" /> SSL / HTTPS</label>
+          <label><input type="checkbox" /> Environment variables and secrets</label>
+          <label><input type="checkbox" /> EC2</label>
+          <label><input type="checkbox" /> S3</label>
+          <label><input type="checkbox" /> CloudFront</label>
+          <label><input type="checkbox" /> IAM</label>
+          <label><input type="checkbox" /> Route 53 basics</label>
+          <label><input type="checkbox" /> CloudWatch basics</label>
+          <label><input type="checkbox" /> Deploy frontend + backend</label>
+          <label><input type="checkbox" /> Debug a failed deployment</label>
+        </div>
+        <p>
+          <b>Architecture to understand:</b> Internet → CDN/CloudFront → frontend → Nginx →
+          Node/Express → database/storage.
+        </p>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 6 — System Design</h2>
+        <p>
+          <span class="tag">Weeks 19–22</span> Learn the building blocks first, then design systems.
+        </p>
+        <div class="checklist">
+          <label><input type="checkbox" /> Authentication system</label>
+          <label><input type="checkbox" /> URL shortener</label>
+          <label><input type="checkbox" /> File upload system</label>
+          <label><input type="checkbox" /> Chat application</label>
+          <label><input type="checkbox" /> Notification system</label>
+          <label><input type="checkbox" /> Load balancing</label>
+          <label><input type="checkbox" /> Caching / Redis</label>
+          <label><input type="checkbox" /> Database indexing</label>
+          <label><input type="checkbox" /> Queues</label>
+          <label><input type="checkbox" /> WebSockets</label>
+          <label><input type="checkbox" /> CDN / object storage</label>
+          <label><input type="checkbox" /> Rate limiting</label>
+          <label><input type="checkbox" /> Horizontal scaling</label>
+        </div>
+      </div>
+
+      <div class="card phase">
+        <h2>Phase 7 — Interview Mode</h2>
+        <p>
+          <span class="tag">February–March</span> Stop collecting courses. Start proving what you
+          know.
+        </p>
+        <div class="checklist">
+          <label><input type="checkbox" /> Resume updated with measurable ownership</label>
+          <label><input type="checkbox" /> GitHub cleaned</label>
+          <label><input type="checkbox" /> Portfolio/project updated</label>
+          <label><input type="checkbox" /> 2-minute current-project explanation</label>
+          <label><input type="checkbox" /> 2-minute demo-project explanation</label>
+          <label><input type="checkbox" /> Common HR/behavioral answers prepared</label>
+          <label><input type="checkbox" /> JavaScript mock interviews</label>
+          <label><input type="checkbox" /> React mock interviews</label>
+          <label><input type="checkbox" /> Node/MERN mock interviews</label>
+          <label><input type="checkbox" /> DSA timed practice</label>
+          <label><input type="checkbox" /> System design mock</label>
+          <label><input type="checkbox" /> Salary negotiation practice</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Weekly Routine</h2>
+        <table>
+          <tr>
+            <th>Day</th>
+            <th>Focus</th>
+            <th>Suggested time</th>
+          </tr>
+          <tr>
+            <td>Mon</td>
+            <td>JavaScript / current phase theory</td>
+            <td>30–45 min</td>
+          </tr>
+          <tr>
+            <td>Tue</td>
+            <td>DSA in JavaScript</td>
+            <td>30–45 min</td>
+          </tr>
+          <tr>
+            <td>Wed</td>
+            <td>React / Node / current phase theory</td>
+            <td>30–45 min</td>
+          </tr>
+          <tr>
+            <td>Thu</td>
+            <td>DSA + explain solution aloud</td>
+            <td>30–45 min</td>
+          </tr>
+          <tr>
+            <td>Fri</td>
+            <td>Interview question + weekly work log</td>
+            <td>30 min</td>
+          </tr>
+          <tr>
+            <td>Sat</td>
+            <td>Deep work: project / system design / deployment</td>
+            <td>3–4 hrs</td>
+          </tr>
+          <tr>
+            <td>Sun</td>
+            <td>Revision + mock interview + next-week planning</td>
+            <td>2–3 hrs</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="card">
+        <h2>Every Friday — Proof of Work</h2>
+        <p>Write 5–10 bullets. This becomes your evidence for the April appraisal.</p>
+        <div class="checklist">
+          <label><input type="checkbox" /> What did I deliver?</label>
+          <label><input type="checkbox" /> What did I own independently?</label>
+          <label><input type="checkbox" /> What technical problem did I solve?</label>
+          <label><input type="checkbox" /> What bug/production issue did I resolve?</label>
+          <label
+            ><input type="checkbox" /> What deployment/testing/client coordination did I
+            handle?</label
+          >
+          <label><input type="checkbox" /> What responsibility increased this month?</label>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Financial Runway</h2>
+        <p><b>Objective:</b> create freedom to change jobs without panic.</p>
+        <div class="month-grid">
+          <div class="month"><strong>Milestone 1</strong><br />₹50,000 emergency fund</div>
+          <div class="month"><strong>Milestone 2</strong><br />₹1,00,000+ emergency fund</div>
+          <div class="month">
+            <strong>Longer term</strong><br />₹1.2–1.5L+ depending on expenses
+          </div>
+        </div>
+        <p style="margin-top: 12px">
+          Keep emergency money safe and accessible. Treat long-term SIPs and emergency savings as
+          separate buckets.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>April 2027 Readiness Test</h2>
+        <p>You are ready when most of these are true:</p>
+        <div class="checklist">
+          <label><input type="checkbox" /> I can solve common DSA patterns in JavaScript.</label>
+          <label
+            ><input type="checkbox" /> I can explain JavaScript fundamentals without memorized
+            definitions.</label
+          >
+          <label
+            ><input type="checkbox" /> I can explain React architecture and common hooks.</label
+          >
+          <label><input type="checkbox" /> I can design and build REST APIs in Node/Express.</label>
+          <label><input type="checkbox" /> I understand MongoDB and SQL fundamentals.</label>
+          <label
+            ><input type="checkbox" /> I can explain authentication, RBAC and API security.</label
+          >
+          <label
+            ><input type="checkbox" /> I have one proper full-stack project I can
+            demonstrate.</label
+          >
+          <label
+            ><input type="checkbox" /> I have deployed a project and understand the deployment
+            architecture.</label
+          >
+          <label><input type="checkbox" /> I can explain basic system design concepts.</label>
+          <label
+            ><input type="checkbox" /> I can explain my Lemon Yellow work clearly in 2–3
+            minutes.</label
+          >
+          <label><input type="checkbox" /> I have 6+ months of documented work evidence.</label>
+          <label
+            ><input type="checkbox" /> I have an emergency fund and don't need to make a desperate
+            job decision.</label
+          >
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Your Career Position by April</h2>
+        <p style="font-size: 18px"><b>Current:</b> “I hope the company recognizes my work.”</p>
+        <p style="font-size: 18px">
+          <b>Target:</b> “I have evidence of my impact, stronger technical skills, interview
+          readiness, and enough financial runway to make a deliberate career decision.”
+        </p>
+      </div>
+
+      <p class="footer">
+        Built as a practical tracking dashboard. Save this HTML locally and update the checkboxes as
+        you progress.
+      </p>
+    </div>
+
+    <script>
+      const boxes = [...document.querySelectorAll('input[type="checkbox"]')];
+      boxes.forEach((box, i) => {
+        const key = "arjun-roadmap-" + i;
+        box.checked = localStorage.getItem(key) === "1";
+        box.addEventListener("change", () => localStorage.setItem(key, box.checked ? "1" : "0"));
+      });
+      function resetChecks() {
+        if (confirm("Reset all roadmap checkboxes?")) {
+          boxes.forEach((b, i) => {
+            b.checked = false;
+            localStorage.removeItem("arjun-roadmap-" + i);
+          });
+        }
+      }
+    </script>
+  </body>
+</html>

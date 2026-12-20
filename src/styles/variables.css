@@ -1,0 +1,19 @@
+/* Design tokens. Change a value here and the whole app follows. */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-accent: #4f46e5;
+
+  --radius: 6px;
+  --space: 1rem;
+}
+
+:root[data-theme='dark'] {
+  --color-bg: #121212;
+  --color-text: #f3f4f6;
+  --color-muted: #9ca3af;
+  --color-border: #2a2a2a;
+  --color-accent: #818cf8;
+}
